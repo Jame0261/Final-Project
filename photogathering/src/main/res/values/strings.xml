@@ -1,0 +1,27 @@
+<resources>
+    <string name="app_name">Photo Gathering</string>
+    <string name="ambient_light">Ambient Light</string>
+    <string name="proximity_sensor">Proximity Sensor</string>
+    <string name="photo_thumbnail">Photo Thumbnail</string>
+    <string name="scan_qr">Scan QR Code</string>
+    <string name="take_photo">Take Photo</string>
+    <string name="view_history">View History</string>
+    <string name="clear_history">Clear History</string>
+    <string name="connect_device">Connect to Device</string>
+    <string name="connected">Connected</string>
+    <string name="disconnected">Disconnected</string>
+    <string name="photo_saved">Photo saved to history</string>
+    <string name="history_cleared">History cleared</string>
+    <string name="light_value">Light: %.2f lux</string>
+    <string name="proximity_value">Proximity: %.2f cm</string>
+    <string name="local_device">Local Device</string>
+    <string name="remote_device">Remote Device: %s</string>
+    <string name="history_details">History Details</string>
+    <string name="timestamp">Timestamp: %s</string>
+    <string name="device_info">Device Info: %s</string>
+    <string name="permission_required">Permission Required</string>
+    <string name="grant_permissions">Please grant all required permissions</string>
+    <string name="ok">OK</string>
+    <string name="scan_qr_code">Scan QR Code to Connect</string>
+    <string name="no_device_connected">No device connected</string>
+</resources>
